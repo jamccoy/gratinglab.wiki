@@ -17,6 +17,9 @@ next publish.
 | See what has actually been established, with evidence | **[findings](findings)** |
 | Find the literature behind a method | **[references](references)** |
 | Run or read a mutation-testing sweep | **[mutation-testing](mutation-testing)** |
+| Analyse an AFM scan: the metrology window's own guide | **[AFM overview](AFM-overview)**, then the AFM pages in the sidebar |
+| Correct for the tip, or pick a ScanAsyst-Air preset | **[AFM tip correction](AFM-tip-correction)** |
+| See how much the groove shape varies down a scan | **[AFM swath statistics](AFM-swath-statistics)** |
 
 ## The shape of it
 
